@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prateek Pachauri | Portfolio</title>
+    <meta name="description" content="Portfolio of Prateek Pachauri - International Relations & World Politics Student">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Custom Cursor -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <!-- Background Video -->
+    <div class="video-background">
+        <div class="overlay"></div>
+        <video autoplay muted loop playsinline id="bg-video">
+            <source src="assets/background.mp4" type="video/mp4">
+        </video>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="glass-nav">
+        <div class="logo" style="opacity: 0; pointer-events: none;"></div> <!-- Hidden as requested -->
+        <div class="nav-links">
+            <a href="#about" class="hover-effect">About</a>
+            <a href="#publications" class="hover-effect">Publications</a>
+            <a href="#blog" class="hover-effect">Blog</a>
+            <a href="#contact" class="hover-effect">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+        <div class="hero-content">
+            <div class="profile-container hover-trigger">
+                <img src="assets/me.jpeg" alt="Prateek Pachauri" class="profile-img">
+                <div class="profile-glow"></div>
+            </div>
+            <h1 class="glitch-text hover-effect gradient-text" data-text="Prateek Pachauri">Prateek Pachauri</h1>
+            <p class="subtitle">International Relations & World Politics</p>
+            <p class="institution">Tomsk State University, Russian Federation</p>
+            <p class="faculty">Faculty of History and Political Science</p>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll</span>
+            <i data-lucide="chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- About / Skills Section -->
+    <section id="about" class="content-section">
+        <div class="container">
+            <h2 class="section-title hover-effect">About & Skills</h2>
+            <div class="grid-layout">
+                <div class="text-content glass-card" style="grid-column: span 2;">
+                    <p>I am a close observer of world politics, employing critical and strategic thinking to analyze
+                        global events. My academic focus lies in understanding the volatile world order through the lens
+                        of history and geopolitics.</p>
+
+                    <div class="skills-tags">
+                        <span class="tag hover-effect">Soft & Hard Power</span>
+                        <span class="tag hover-effect">Ancient Russian History</span>
+                        <span class="tag hover-effect">Indo-Aryan Linguistics</span>
+                        <span class="tag hover-effect">Public Diplomacy</span>
+                        <span class="tag hover-effect">Information Warfare</span>
+                        <span class="tag hover-effect">Intelligence Operations</span>
+                        <span class="tag hover-effect">Non-kinetic Methods</span>
+                    </div>
+                </div>
+                <!-- Images removed as requested -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Publications Section -->
+    <section id="publications" class="content-section">
+        <div class="container">
+            <h2 class="section-title hover-effect">Publications</h2>
+            <div class="cards-grid">
+                <a href="https://ijisem.com/journal/index.php/ijisem/search/index?query=Prateek+Pachauri"
+                    target="_blank" class="publication-card glass-card hover-effect">
+                    <div class="card-icon"><i data-lucide="book-open"></i></div>
+                    <h3>Aryan Invasion Myth</h3>
+                    <p>How the Aryan invasion myth was engineered.</p>
+                    <span class="read-more">Read Article <i data-lucide="arrow-right"></i></span>
+                </a>
+                <a href="https://ijisem.com/journal/index.php/ijisem/search/index?query=Prateek+Pachauri"
+                    target="_blank" class="publication-card glass-card hover-effect">
+                    <div class="card-icon"><i data-lucide="flag"></i></div>
+                    <h3>Indo-China Struggle</h3>
+                    <p>Laos, Vietnam, Cambodia - The Freedom Struggle of Indo-China.</p>
+                    <span class="read-more">Read Article <i data-lucide="arrow-right"></i></span>
+                </a>
+                <a href="https://ijisem.com/journal/index.php/ijisem/search/index?query=Prateek+Pachauri"
+                    target="_blank" class="publication-card glass-card hover-effect">
+                    <div class="card-icon"><i data-lucide="landmark"></i></div>
+                    <h3>Majapahit Empire</h3>
+                    <p>The Peak of Indonesian Civilization.</p>
+                    <span class="read-more">Read Article <i data-lucide="arrow-right"></i></span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section id="blog" class="content-section">
+        <div class="container">
+            <h2 class="section-title hover-effect">MetaSense Blog</h2>
+            <div class="blog-feature glass-card hover-effect">
+                <div class="blog-content">
+                    <h3>Insights on Psychology & Philosophy</h3>
+                    <p>My channel on the Russian blog platform Джен (Dzen). Latest publication: "Am I atheist or what?"
+                    </p>
+                    <a href="https://dzen.ru/id/68f25fbb73fc79313a54e920" target="_blank" class="btn-primary">
+                        Visit Channel <i data-lucide="external-link"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="content-section">
+        <div class="container">
+            <h2 class="section-title hover-effect">Get in Touch</h2>
+            <div class="contact-grid">
+                <a href="mailto:arceus1722@gmail.com" class="contact-item glass-card hover-effect">
+                    <i data-lucide="mail"></i>
+                    <span>arceus1722@gmail.com</span>
+                </a>
+                <a href="tel:+79059905464" class="contact-item glass-card hover-effect">
+                    <i data-lucide="phone"></i>
+                    <span>+7 905 990 54 64</span>
+                </a>
+                <a href="https://x.com/rusprateek77" target="_blank" class="contact-item glass-card hover-effect">
+                    <i data-lucide="twitter"></i>
+                    <span>@rusprateek77</span>
+                </a>
+                <a href="https://t.me/Prateek47" target="_blank" class="contact-item glass-card hover-effect">
+                    <i data-lucide="send"></i>
+                    <span>Prateek47</span>
+                </a>
+                <a href="https://hh.ru/profile/me?hhtmFrom=ProfileActivator" target="_blank"
+                    class="contact-item glass-card hover-effect">
+                    <i data-lucide="briefcase"></i>
+                    <span>hh.ru Profile</span>
+                </a>
+                <a href="https://vk.com/steelrats77" target="_blank" class="contact-item glass-card hover-effect">
+                    <i data-lucide="globe"></i>
+                    <span>VK Profile</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Prateek Pachauri. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+
+</html>
